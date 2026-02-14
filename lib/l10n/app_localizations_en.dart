@@ -1214,7 +1214,7 @@ class SEn extends S {
   String get buyMeAKoFi => 'Buy me a Ko-fi';
 
   @override
-  String get aboutEnsemble => 'About Ensemble';
+  String get aboutEnsemble => 'About Ensemble [AvdH]';
 
   @override
   String get version => 'Version';

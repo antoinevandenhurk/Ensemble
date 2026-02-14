@@ -1324,13 +1324,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   _LinkButton(
                     icon: Icons.code_rounded,
                     label: S.of(context)!.visitGitHubRepo,
-                    onTap: () => _launchUrl('https://github.com/CollotsSpot/Ensemble'),
+                    onTap: () => _launchUrl('https://github.com/antoinevandenhurk/Ensemble'),
                   ),
                   const SizedBox(height: 8),
                   _LinkButton(
                     icon: Icons.bug_report_outlined,
                     label: S.of(context)!.reportABug,
-                    onTap: () => _launchUrl('https://github.com/CollotsSpot/Ensemble/issues'),
+                    onTap: () => _launchUrl('https://github.com/antoinevandenhurk/Ensemble/issues'),
                   ),
                 ],
               ),

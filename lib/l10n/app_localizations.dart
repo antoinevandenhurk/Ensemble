@@ -2252,7 +2252,7 @@ abstract class S {
   /// About Ensemble section
   ///
   /// In en, this message translates to:
-  /// **'About Ensemble'**
+  /// **'About Ensemble [AvdH]'**
   String get aboutEnsemble;
 
   /// Version label
