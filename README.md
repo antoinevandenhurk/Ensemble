@@ -145,6 +145,20 @@ If you run Music Assistant as a Home Assistant add-on:
 
 For access outside your home network, you'll need to expose Music Assistant through a reverse proxy (e.g., Traefik, Nginx Proxy Manager, Cloudflare Tunnel).
 
+### To use the app with Android Auto you will need additional steps
+
+1. Enable debug mode in your Android Auto:
+   - in Android Auto menu on your phone, click repeatedly on `Version and permission info` text, until dialog appears, that will allow you turning dev mode on;
+   - after turning it on, in overflow menu (three dots on top) choose `Developer settings`;
+   - in dev settings, find and enable `Unknown sources`;
+   - after this, customize your launcher to show Music Assistant.
+     
+2. Set up VPN.
+   Since Music Assistant API isn't exposed, you will need to have active VPN connection on your phone, so the app can reach the server.
+   Make sure you have Android Auto in exclusions in your VPN app, because Android Auto won't work with VPN connection.
+   
+*Disclamer: this is debug version of application, and isn't recommended for usage beyond testing purposes!*
+
 ## Requirements
 
 - Music Assistant server (v2.7.0 beta 20 or later recommended)
