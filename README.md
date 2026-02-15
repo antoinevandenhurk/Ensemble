@@ -1,11 +1,10 @@
 <div align="center">
   <img src="assets/images/ensemble_logo.png" alt="Ensemble Logo" height="200">
 
-  [![GitHub release](Releases · antoinevandenhurk/Ensemble https://share.google/PcHILpg7Hek0vAuOJ)
-  [![GitHub Downloads](https://img.shields.io/github/downloads/CollotsSpot/Ensemble/latest/total?style=for-the-badge&logo=android&label=APK%20Downloads&color=green)](https://github.com/CollotsSpot/Ensemble/releases/latest)
+  [![GitHub release](https://img.shields.io/badge/Release-v3.0.3-blue?style=for-the-badge&logo=github)](https://github.com/antoinevandenhurk/Ensemble/releases)
+  [![GitHub Downloads](https://img.shields.io/github/downloads/CollotsSpot/Ensemble/latest/total?style=for-the-badge&logo=android&label=APK%20Downloads&color=green)](https://github.com/antoinevandenhurk/Ensemble//releases/latest)
   [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-  [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=GitHub%20Sponsors&logoColor=white)](https://github.com/sponsors/CollotsSpot)
-  [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=Ko-fi&logoColor=white)](https://ko-fi.com/collotsspot)
+
 
 ---
 
@@ -25,7 +24,7 @@ This application was built with AI-assisted development using **Claude Code** an
 
 ## Also See
 
-**[Ensemble TV](https://github.com/CollotsSpot/ensemble-tv)** - A simple Android TV client for Music Assistant that displays what's currently playing on your TV with remote control support.
+**[Ensemble TV](https://github.com/antoinevandenhurk/Ensemble/-tv)** - A simple Android TV client for Music Assistant that displays what's currently playing on your TV with remote control support.
 
 ---
 
@@ -117,7 +116,7 @@ This application was built with AI-assisted development using **Claude Code** an
 
 ## Download
 
-Download the latest release from the [Releases page](https://github.com/CollotsSpot/Ensemble/releases).
+Download the latest release from the [Releases page](https://github.com/antoinevandenhurk/Ensemble//releases).
 
 ## Setup
 
@@ -191,7 +190,7 @@ MIT License
 
 1. Clone the repository
 ```bash
-git clone https://github.com/CollotsSpot/Ensemble.git
+git clone https://github.com/antoinevandenhurk/Ensemble/.git
 cd Ensemble
 ```
 
