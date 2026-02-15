@@ -148,6 +148,8 @@ class _MusicAssistantAppState extends State<MusicAssistantApp> with WidgetsBindi
     _initHardwareVolumeControl();
     // Listen to player selection changes to toggle volume interception
     _musicProvider.addListener(_onProviderChanged);
+    // Set the provider for browsable media
+    audioHandler.setMusicAssistantProvider(_musicProvider);
   }
 
   Future<void> _initHardwareVolumeControl() async {
