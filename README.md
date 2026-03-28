@@ -4,7 +4,7 @@
   [![GitHub release](https://img.shields.io/badge/Release-v3.0.3-blue?style=for-the-badge&logo=github)](https://github.com/antoinevandenhurk/Ensemble/releases)
   [![GitHub Downloads](https://img.shields.io/github/downloads/CollotsSpot/Ensemble/latest/total?style=for-the-badge&logo=android&label=APK%20Downloads&color=green)](https://github.com/antoinevandenhurk/Ensemble//releases/latest)
   [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-  [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=Ko-fi&logoColor=white)]([https://ko-fi.com/collotsspot](https://ko-fi.com/antoinevandenhurk))
+  [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=Ko-fi&logoColor=white)]([(https://ko-fi.com/antoinevandenhurk)](https://ko-fi.com/antoinevandenhurk))
 
 ---
 
